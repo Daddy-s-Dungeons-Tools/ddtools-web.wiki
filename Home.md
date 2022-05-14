@@ -38,4 +38,4 @@ The platform is split into two parts:
       - Functions - Grants more control over the platform and database 
  - For the frontend, we are using the [Chakra UI](https://chakra-ui.com/) CSS component library with [Framer Motion](https://www.framer.com/motion/) for animations and transitions.
 
-For more information, see the Getting Started page.
+For more information, see the [Getting Started](https://github.com/Daddy-s-Dungeons-Tools/ddtools-web/wiki/Getting-Started) page.
