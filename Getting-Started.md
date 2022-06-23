@@ -44,6 +44,7 @@ A new directory called `ddtools-web` should be created, and you should see one o
 
 ### 3. Install Firebase CLI
 In order to work with components that use Firebase, you will need to install and set up [Firebase CLI](https://firebase.google.com/docs/cli), which provides tools for managing, viewing, and deploying Firebase projects.
+ - Note that running Firebase functions requires Java to be installed and added to the system's PATH ([#25](https://github.com/Daddy-s-Dungeons-Tools/ddtools-web/issues/25))
  - The Firebase CLI can be installed as a standalone binary or through a package manager such as npm. For uniformity, I recommend using npm.
 Test Firebase CLI by opening a new terminal/bash/shell window and run `firebase`. 
 <table align="center">
